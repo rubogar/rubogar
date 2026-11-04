@@ -152,8 +152,8 @@
 ## 📬 ¿Quieres ficharme para tu equipo?
 
 [![Email](https://img.shields.io/badge/Email-rubeng.colchero%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rubeng.colchero@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO)
-[![GitHub](https://img.shields.io/badge/GitHub-Mis%20proyectos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rub%C3%A9n-garc%C3%ADa-colchero/)
+[![GitHub](https://img.shields.io/badge/GitHub-Mis%20proyectos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rubogar)
 
 ### 🏀 *"El talento gana partidos, pero el trabajo en equipo y la inteligencia ganan campeonatos."* 🏆
 
