@@ -113,6 +113,7 @@
 
 | Año | Curso | Horas |
 |:---:|---|:---:|
+| 2026 | Programación .NET | 314 h |
 | 2025 | Desarrollo Web Frontend con React | 250 h |
 | 2012 | Técnico de Diseño Gráfico | 200 h |
 | 2011 | Administrador de Bases de Datos | 400 h |
